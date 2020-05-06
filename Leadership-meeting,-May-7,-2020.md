@@ -1,0 +1,38 @@
+OpenMaine leadership team meeting agenda for May 7, 2020
+
+Proposed agenda:
+
+1. Planning for May Meetup
+  a. Zoom format seems to be going well... comments / room for improvement?
+  b. agenda for this month? roles?
+
+2. Active projects
+  a. Food pantries
+  ... others?
+
+3. Nascent or potential projects
+   e.g., GPCOG, Preble Street, Library
+
+4. OpenMaine business, e.g., 
+  a. Documents that still need to be created (or located? I think some things are still scattered in google docs)
+  b. Processes that still need to be defined
+  c. Updates needed or that we should think about for the web site
+  d. Funding: We have $926 in the CfA account (+/- recent updates)
+
+
+Template for recent OpenMaine Zoom meetings, e.g. here: 
+March: https://docs.google.com/document/d/1BEtBy2DPyUbMzGqmf7sl3g1OgHJcPMABY_HuQzgGcPQ/edit
+April: https://docs.google.com/document/d/1yufeRwrWPdhPoX8qAlzALFTWsbbkGFA7bb7yfasWBmw/edit
+
+General Zoom structure:
+6:00-6:15 Intro as Group
+  including pointing out the Code of Conduct
+6:15- 6:30 Project Updates
+  COVID-19
+  Maine Ballot
+  ... others?
+6:30-7:30 Discussion and/or Project Breakouts
+  ... we have been ending at around 7pm, IIRC
+  ... that seems to be about the right length of time for a Zoom meeting
+
+
