@@ -23,9 +23,9 @@ Proposed agenda:
 ***
 
 ### Template for recent OpenMaine Zoom meetings
-e.g. here: 
-March: https://docs.google.com/document/d/1BEtBy2DPyUbMzGqmf7sl3g1OgHJcPMABY_HuQzgGcPQ/edit
-April: https://docs.google.com/document/d/1yufeRwrWPdhPoX8qAlzALFTWsbbkGFA7bb7yfasWBmw/edit
+e.g. here:
+* March: https://docs.google.com/document/d/1BEtBy2DPyUbMzGqmf7sl3g1OgHJcPMABY_HuQzgGcPQ/edit
+* April: https://docs.google.com/document/d/1yufeRwrWPdhPoX8qAlzALFTWsbbkGFA7bb7yfasWBmw/edit
 
 **General Zoom structure:**
 6:00-6:15 Intro as Group
