@@ -28,6 +28,7 @@ e.g. here:
 * April: https://docs.google.com/document/d/1yufeRwrWPdhPoX8qAlzALFTWsbbkGFA7bb7yfasWBmw/edit
 
 **General Zoom structure:**
+
 6:00-6:15 Intro as Group
 *   including pointing out the Code of Conduct
 *   who's here, how are they doing these days
