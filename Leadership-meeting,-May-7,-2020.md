@@ -2,7 +2,7 @@ OpenMaine leadership team meeting agenda for May 7, 2020
 
 Proposed agenda:
 
-1. Planning for May Meetup
+1. Planning for May Meetup (see notes below)
   a. Zoom format seems to be going well... comments / room for improvement?
   b. agenda for this month? roles?
 
@@ -20,7 +20,7 @@ Proposed agenda:
   d. Funding: We have $926 in the CfA account (+/- recent updates)
 
 
-Template for recent OpenMaine Zoom meetings, e.g. here: 
+### Template for recent OpenMaine Zoom meetings, e.g. here: 
 March: https://docs.google.com/document/d/1BEtBy2DPyUbMzGqmf7sl3g1OgHJcPMABY_HuQzgGcPQ/edit
 April: https://docs.google.com/document/d/1yufeRwrWPdhPoX8qAlzALFTWsbbkGFA7bb7yfasWBmw/edit
 
