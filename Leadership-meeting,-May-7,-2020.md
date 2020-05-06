@@ -18,7 +18,9 @@ Proposed agenda:
 *   Processes that still need to be defined
 *   Updates needed or that we should think about for the web site
 *   Funding: We have 26 in the CfA account (+/- recent updates)
-````
+
+
+***
 
 ### Template for recent OpenMaine Zoom meetings, e.g. here: 
 March: https://docs.google.com/document/d/1BEtBy2DPyUbMzGqmf7sl3g1OgHJcPMABY_HuQzgGcPQ/edit
