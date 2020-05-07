@@ -17,7 +17,7 @@ Proposed agenda:
 *   Documents that still need to be created (or located? I think some things are still scattered in google docs)
 *   Processes that still need to be defined
 *   Updates needed or that we should think about for the web site
-*   Funding: We have 26 in the CfA account (+/- recent updates)
+*   Funding: We have $926 in the CfA account (+/- recent updates)
 
 
 ***
