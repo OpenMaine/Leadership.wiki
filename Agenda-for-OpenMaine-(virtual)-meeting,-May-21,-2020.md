@@ -1,5 +1,4 @@
-![openmaine logo](http://openmaine.org/img/icon.5.png)
-
+![openmaine logo](https://openmaine.github.io/Leadership/icon.5.30.png)
 
 **OpenMaine**
 -- A Code for America Brigade
