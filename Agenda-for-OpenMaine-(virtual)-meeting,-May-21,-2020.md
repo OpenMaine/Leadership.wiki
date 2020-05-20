@@ -1,0 +1,19 @@
+![openmaine logo](http://openmaine.org/img/icon.5.png)
+
+Zoom link (unknown; might be: https://zoom.us/j/671309277?pwd=c2ZIWnVDS0RndVRiQkp5RkNGclNPdz09)
+
+1. Please see our [Code of Conduct](http://openmaine.org/CodeofConduct/index.html). This applies both virtually and in-person.
+2. [Join our Slack](https://join.slack.com/t/openmaine/shared_invite/zt-57d28mv4-j~WPnaNxVq43GDX~3Te4Hg) to continue the conversation on projects.
+3. [Browse our GitHub](https://github.com/OpenMaine) to check project status and where you can plug in. The GitHub is where our projects "live" and the project ideas are stored.
+
+
+### Agenda
+
+**6:00-6:15** Intro as Group; check-ins for how folks are doing
+
+**6:15-6:30** Project pitch / help request from ???
+
+**6:30- 6:45** COVID-19 Project Updates, including
+
+**6:45-7:30** Discussion and/or Project Breakouts
+
