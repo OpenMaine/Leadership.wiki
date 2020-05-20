@@ -13,7 +13,17 @@ Zoom link (unknown; might be: https://zoom.us/j/671309277?pwd=c2ZIWnVDS0RndVRiQk
 
 **6:15-6:30** Project pitch / help request from ???
 
-**6:30- 6:45** COVID-19 Project Updates, including
+**6:30- 6:45** COVID-19 Project Updates (see below for list)
 
 **6:45-7:30** Discussion and/or Project Breakouts
+
+
+### Currently active projects include...
+* Maine Ballot
+  GitHub repo: [https://github.com/OpenMaine/maineballot](https://github.com/OpenMaine/maineballot)
+
+* Food pantries
+  GitHub repo: [https://github.com/OpenMaine/covid19-foodmap](https://github.com/OpenMaine/covid19-foodmap)
+
+
 
