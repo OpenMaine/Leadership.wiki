@@ -1,4 +1,7 @@
 ![openmaine logo](http://openmaine.org/img/icon.5.png)
+**OpenMaine**
+_A Code for America Brigade_
+
 
 Zoom link (unknown; might be: https://zoom.us/j/671309277?pwd=c2ZIWnVDS0RndVRiQkp5RkNGclNPdz09)
 
