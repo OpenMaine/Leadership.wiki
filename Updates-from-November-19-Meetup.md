@@ -7,4 +7,4 @@ New Projects
 
 Project updates
 
-- We completed the design audit for MyMaineConnection! [You can view the completed version here.](https://docs.google.com/presentation/d/1pEj01G3N_ow2sRzuXviGP5lbgS7J_kJht1OrGCwjYlY/edit?usp=sharing).
+- We completed the design audit for MyMaineConnection! [You can view the completed version here.](https://docs.google.com/presentation/d/1pEj01G3N_ow2sRzuXviGP5lbgS7J_kJht1OrGCwjYlY/edit?usp=drivesdk).
