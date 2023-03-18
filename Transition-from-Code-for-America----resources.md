@@ -15,6 +15,8 @@ To-Do List:
   * Fiscal sponsor meeting April 6, 7pm -- three options will be discussed
   * [Open Collective Foundation](https://opencollective.com/) may be the best bet
     * need to maintain "no political activity", which was also true of CfA
+    * 5% of donations goes to them
 * Transfer funds
 * Transfer domain name
 * Transfer or cancel Meetup
+  * $60/year
