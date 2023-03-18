@@ -1,0 +1,9 @@
+* [Brigade offboarding document](https://cfa.notion.site/Brigade-Offboarding-Process-efe513bdc47844febb89dd8d404293dc)
+* [FAQ](https://cfa.notion.site/Frequently-Asked-Questions-FAQ-c4f08102c60544828e9ea4501bf2bc65#a3babcc73f7d4e8681d46d43efbbaa50)
+* [Info on fiscal sponsors](https://cfa.notion.site/Fiscal-Sponsorship-Guide-dbc0133885464f8ca1073f0dc10affe0)
+* [Airtable showing brigade in-kind resources in use](https://airtable.com/shrzlQY5kYZxC5aS1/tblikpPFdFogF8Y44)
+  We have:
+  * Our domain name, at Namecheap
+  * Google (I think this is emails we barely use and maybe some files on gdrive)
+* [Spreadsheet of brigade finances with CfA](https://docs.google.com/spreadsheets/d/1k_9sisUAoiGuZCIcY9efRjE8vv8uM3uwWyhU1sANYGo/edit#gid=895009187)
+  * $954.92 for us
