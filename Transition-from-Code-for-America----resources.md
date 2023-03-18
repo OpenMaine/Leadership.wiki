@@ -7,3 +7,12 @@
   * Google (I think this is emails we barely use and maybe some files on gdrive)
 * [Spreadsheet of brigade finances with CfA](https://docs.google.com/spreadsheets/d/1k_9sisUAoiGuZCIcY9efRjE8vv8uM3uwWyhU1sANYGo/edit#gid=895009187)
   * $954.92 for us
+
+To-Do List:
+* Sign MOU by May 1 (best plan for us; grace periods will allow many resources to continue till December 2023)
+* Find a new fiscal sponsor
+  * Fiscal sponsor meeting April 6, 7pm -- three options will be discussed
+  * [Open Collective Foundation](https://opencollective.com/) may be the best bet
+* Transfer funds
+* Transfer domain name
+* Transfer or cancel Meetup
