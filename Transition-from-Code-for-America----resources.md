@@ -28,3 +28,4 @@
 * Transfer domain name
 * Transfer or cancel Meetup
   * $60/year
+* Figure out how we want to handle Zoom
