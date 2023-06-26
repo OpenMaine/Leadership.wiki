@@ -29,3 +29,10 @@
 * Transfer or cancel Meetup
   * $60/year
 * Figure out how we want to handle Zoom
+
+
+# Some Open Collective benefits for us
+
+* Slack for nonprofits (free to us; will keep all history)
+* Google to restore/keep hello@openmaine plus gdrive, etc.
+* First Friday of the month: meeting for all opencollective groups (more info to come)
