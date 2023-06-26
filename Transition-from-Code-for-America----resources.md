@@ -8,7 +8,8 @@
 * [Spreadsheet of brigade finances with CfA](https://docs.google.com/spreadsheets/d/1k_9sisUAoiGuZCIcY9efRjE8vv8uM3uwWyhU1sANYGo/edit#gid=895009187)
   * $954.92 for us
 
-To-Do List:
+To-Do List
+Done:
 * Sign MOU by May 1 (best plan for us; grace periods will allow many resources to continue till December 2023)
   * [Brigade Status Declaration Form](https://airtable.com/shrWhzOUHMqrCMh71)
   * DONE
@@ -19,6 +20,9 @@ To-Do List:
     * 5% of donations goes to them, but 0% host fee for 
   * DONE --> opencollective  -- we are https://opencollective.com/openmaine
 * Transfer funds
+  * DONE; agreement signed by CfA and OpenCollective
+
+Still to do:
 * Transfer domain name
 * Transfer or cancel Meetup
   * $60/year
