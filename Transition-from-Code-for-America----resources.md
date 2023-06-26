@@ -11,11 +11,13 @@
 To-Do List:
 * Sign MOU by May 1 (best plan for us; grace periods will allow many resources to continue till December 2023)
   * [Brigade Status Declaration Form](https://airtable.com/shrWhzOUHMqrCMh71)
+  * DONE
 * Find a new fiscal sponsor
   * Fiscal sponsor meeting April 6, 7pm -- three options will be discussed
   * [Open Collective Foundation](https://opencollective.com/) may be the best bet
     * need to maintain "no political activity", which was also true of CfA
     * 5% of donations goes to them, but 0% host fee for 
+  * DONE --> opencollective  -- we are https://opencollective.com/openmaine
 * Transfer funds
 * Transfer domain name
 * Transfer or cancel Meetup
